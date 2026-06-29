@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR2m0057/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR2m0057/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 欽定武英殿聚珍版程式
+  date: '2015-08-24 22:53:26.008396'
+  source:
+    repository: kanripo
+    path: KR2m0057
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR2m0057_000-WYG.yaml, hash: 'sha256:3ef6f598d4dc3b9a3fdffb62e58e79492fdc8c6b16d7ec9584585223f756c68e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR2m0057_000-WYG.markers.yaml, hash: 'sha256:5047a5687b574b18344d0dac790555b03fd0c6a76f6e3f91a3a635c0617383b9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR2m0057_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 469
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR2m0057_WYG_000-4a
+    span:
+    - body
+    - 469
+    - 601
+  label: 目錄
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR2m0057_WYG_000-6a
+    span:
+    - body
+    - 601
+    - 4323
+  label: 奏議
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR2m0057_WYG_000-21a
+    span:
+    - body
+    - 4323
+    - 6675
+  label: 程式
+  type: section
+  level: 1
+hash: sha256:e5d361e47be87ed48e64a75c8b8fb005963478e4af6cf52de57d36dbfe8ff600
