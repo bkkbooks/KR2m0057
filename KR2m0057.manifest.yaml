@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2m0057/v1
 canonical_location: https://kanripo.org/bkk/KR2m0057/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 欽定武英殿聚珍版程式
   date: '2015-08-24 22:53:26.008396'
@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR2m0057_000.yaml, hash: 'sha256:5092d5db79b2ca36cbab9c3453ba7997308306610370687b9187fd03dee62a81'}
+  - {seq: 0, filename: KR2m0057_000.yaml, hash: 'sha256:79140c50948770b205e5600535e411d4c336eb39e5ed42862e70e4d1ef85ad14'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR2m0057_000.markers.yaml, hash: 'sha256:cc234c0c7e8d036e71b8f4636c8efeaf495b630f28a059385c7d39425c5ca4a8'}
+  - {seq: 0, role: markers, filename: assets/KR2m0057_000.markers.yaml, hash: 'sha256:04d815089fac345c990be61d5e889813379067d5c58a772b5c2e578c1cb69547'}
 table_of_contents:
 - ref:
     seq: 0
@@ -64,4 +64,7 @@ table_of_contents:
   label: 程式
   type: section
   level: 1
-hash: sha256:bbf7de2308ca0fd2bf1e865041f4fbbaccbc1e62c98cc48bf4bc993ca225505c
+hash: sha256:511cccb8688ef9a2e5324696685606be5fbcc6cee13c3c79c484e58bd2bebab0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
