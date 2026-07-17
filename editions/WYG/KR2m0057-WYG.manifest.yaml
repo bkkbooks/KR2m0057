@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR2m0057_000-WYG.yaml, hash: 'sha256:3ef6f598d4dc3b9a3fdffb62e58e79492fdc8c6b16d7ec9584585223f756c68e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR2m0057_000-WYG.markers.yaml, hash: 'sha256:5047a5687b574b18344d0dac790555b03fd0c6a76f6e3f91a3a635c0617383b9'}
+  - {seq: 0, role: markers, filename: assets/KR2m0057_000-WYG.markers.yaml, hash: 'sha256:9f0f97e7278970c831d103d0163f7d5f767ea89bebaea4fd1e0ce5ff0955d9ca'}
 table_of_contents:
 - ref:
     seq: 0
@@ -61,4 +61,4 @@ table_of_contents:
   label: 程式
   type: section
   level: 1
-hash: sha256:e5d361e47be87ed48e64a75c8b8fb005963478e4af6cf52de57d36dbfe8ff600
+hash: sha256:4d6ada341e5c2a17a92ce78837fbf1923502f5a4ee7ce2f5a997e11da3fdf26e
